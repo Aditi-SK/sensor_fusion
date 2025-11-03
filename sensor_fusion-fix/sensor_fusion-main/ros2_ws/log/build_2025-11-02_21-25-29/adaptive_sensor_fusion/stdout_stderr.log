@@ -1,0 +1,16 @@
+running develop
+running egg_info
+creating adaptive_sensor_fusion.egg-info
+writing adaptive_sensor_fusion.egg-info/PKG-INFO
+writing dependency_links to adaptive_sensor_fusion.egg-info/dependency_links.txt
+writing entry points to adaptive_sensor_fusion.egg-info/entry_points.txt
+writing requirements to adaptive_sensor_fusion.egg-info/requires.txt
+writing top-level names to adaptive_sensor_fusion.egg-info/top_level.txt
+writing manifest file 'adaptive_sensor_fusion.egg-info/SOURCES.txt'
+reading manifest file 'adaptive_sensor_fusion.egg-info/SOURCES.txt'
+writing manifest file 'adaptive_sensor_fusion.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/aditi/ros2_ws/install/adaptive_sensor_fusion/lib/python3.10/site-packages/adaptive-sensor-fusion.egg-link (link to .)
+Installing sensor_fusion_node script to /home/aditi/ros2_ws/install/adaptive_sensor_fusion/lib/adaptive_sensor_fusion
+
+Installed /home/aditi/ros2_ws/build/adaptive_sensor_fusion

@@ -1,0 +1,3 @@
+[console_scripts]
+sensor_fusion_node = adaptive_sensor_fusion.ros2_nodes.sensor_fusion_node:main
+

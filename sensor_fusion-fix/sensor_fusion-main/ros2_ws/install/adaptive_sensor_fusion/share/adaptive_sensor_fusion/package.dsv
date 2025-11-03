@@ -1,0 +1,6 @@
+source;share/adaptive_sensor_fusion/hook/pythonpath.ps1
+source;share/adaptive_sensor_fusion/hook/pythonpath.dsv
+source;share/adaptive_sensor_fusion/hook/pythonpath.sh
+source;../../build/adaptive_sensor_fusion/share/adaptive_sensor_fusion/hook/pythonpath_develop.ps1
+source;../../build/adaptive_sensor_fusion/share/adaptive_sensor_fusion/hook/pythonpath_develop.dsv
+source;../../build/adaptive_sensor_fusion/share/adaptive_sensor_fusion/hook/pythonpath_develop.sh
